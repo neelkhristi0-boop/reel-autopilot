@@ -176,10 +176,6 @@
  "planned": [
   {
    "page": "insider-story",
-   "at": "2026-12-25T14:00:00Z"
-  },
-  {
-   "page": "insider-story",
    "at": "2026-12-26T04:00:00Z"
   },
   {
@@ -189,12 +185,24 @@
   {
    "page": "insider-story",
    "at": "2026-12-26T14:00:00Z"
+  },
+  {
+   "page": "insider-story",
+   "at": "2026-12-27T04:00:00Z"
+  },
+  {
+   "page": "prospect-engitech",
+   "at": "2026-12-27T07:00:00Z"
+  },
+  {
+   "page": "insider-story",
+   "at": "2026-12-27T14:00:00Z"
   }
  ],
  "needs": [
   "Add the GEMINI_API_KEY secret in the GitHub repo settings",
   "Add the META_TOKEN secret in the GitHub repo settings"
  ],
- "updated": "2026-12-25T16:27:19Z",
+ "updated": "2026-12-25T21:30:31Z",
  "stats_at": null
 }
